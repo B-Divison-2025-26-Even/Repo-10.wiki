@@ -7,7 +7,7 @@ and demonstrate the principle of oscillation and gravity in a simple mechanical 
 
 # Electromagnet Driven Pendulum Clock – Design Table
 
-| # | Question | Answer | Objective | Function | Constraint |
+| SL. NO | Question | Answer | Objective | Function | Constraint |
 |---|----------|--------|-----------|----------|------------|
 |1|What type of clock are we designing?|Electromagnet driven pendulum clock|Yes|No|No|
 |2|Why use a pendulum?|It provides regular oscillation for timekeeping|No|Yes|No|
