@@ -104,7 +104,8 @@ Design an electromagnet-driven pendulum clock that can maintain accurate time us
 
 **Problem Definition Version 1.3 :-**
 
-Design an electromagnet-driven pendulum clock that maintains accurate time using controlled pendulum oscillations. The clock should be energy-efficient, portable, and safe to operate using a low-voltage power supply (3–6 V). The system size should not exceed about 1 meter in height, the total budget should not exceed Rs. 4000, and it should run continuously for at least 3 hours using battery power. The system should detect the pendulum position using a sensor and activate an electromagnet to provide impulses that maintain the pendulum’s motion and ensure consistent timekeeping.
+
+ Design a pendulum clock mechanism that can accurately show the time. The clock should be reliable and  easy to operate. The clock should be simple and easy to maintain. The clock should operate for a long duration without frequent adjustment. The mechanism should avoid excessive friction and wear. The clock should work for 3 hours continuously. The budget should not exceed Rs.3000.Measure and display time accurately. Transfer energy from the power source to the mechanism. Generate oscillatory motion using a pendulum. Regulate motion  mechanism controls and maintains uniform motion.           
 
 
 
