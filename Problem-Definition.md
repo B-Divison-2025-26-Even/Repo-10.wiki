@@ -64,8 +64,6 @@ and demonstrate the principle of oscillation and gravity in a simple mechanical 
 
 Design an electromagnet-driven pendulum clock that maintains accurate time using controlled pendulum oscillations. The system should be energy-efficient, safe with low-voltage power, and simple to maintain.
 
-## 1.4 Identify Constraints  
-### Step 1: List of Design Constraints
 
 ## 1.4 Identify Constraints  
 ### Step 1: List of Design Constraints
